@@ -47,6 +47,7 @@ This directory contains patches for the PCSX2 emulator. The table below lists pa
 | Project - Snowblind                      | [SLUS-21037](PCSX2%20Patches/SLUS-21037_7849F069.pnach) |Tested :heavy_check_mark:|
 | Red Dead Revolver | [SLUS-20500](PCSX2%20Patches/SLUS-20500_E169BAF8.pnach) [SLES-52478](PCSX2%20Patches/SLES-52478_E2E67E23.pnach) |Tested :heavy_check_mark:|
 | Red Ninja - End of Honor                 | [SLUS-20714](PCSX2%20Patches/SLUS-20714_6B0F338D.pnach) | |
+| Resident Evil - Code: Veronica X | [SLUS-20184](PCSX2%20Patches/SLUS-20184_24036809.pnach) | |
 | Shadow of Rome | [SLUS-20902](PCSX2%20Patches/SLUS-20902_57818AF6.pnach) [SLES-52950](PCSX2%20Patches/SLES-52950_B1995E29.pnach) |Tested :heavy_check_mark:|
 | Shadow of the Colossus | [SCUS-97472](PCSX2%20Patches/SCUS-97472_C19A374E.pnach) [SCES-53326](PCSX2%20Patches/SCES-53326_0F0C4A9C.pnach) |Tested :heavy_check_mark:|
 | ShellShock - Nam '67 | [SLUS-20828](PCSX2%20Patches/SLUS-20828_38bd8d2e.pnach) [SLES-51982](PCSX2%20Patches/SLES-51982_38BD8D2E.pnach) ||
