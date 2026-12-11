@@ -1,0 +1,6 @@
+gametitle=Paris-Marseille Racing II SLES-50994 1C802436
+
+[50 FPS]
+author=Gabominated
+description=Might need EE Overclock (130%).
+patch=0,EE,001D2D68,word,24030002

@@ -331,6 +331,7 @@ PCSX2 is a PlayStation 2 emulator for PC. This project provides a list of patche
 | Pac-Man World Rally | [SLUS-21328](PCSX2%20Patches/SLUS-21328_99BD2C0C.pnach) |
 | Paris-Dakar 2 | [SLES-50879](PCSX2%20Patches/SLES-50879_CB4EBD11.pnach) |  |
 | Paris-Dakar Rally | [SLUS-20324](PCSX2%20Patches/SLUS-20324_EC3E8E86.pnach) |
+| Paris-Marseille Racing II | [SLES-50994](PCSX2%20Patches/SLES-50994_1C802436.pnach) |
 | Peter Jackson's King Kong - The Official Game of the Movie | [SLES-53703](PCSX2%20Patches/SLES-53703_2D0F72D6.pnach) [SLES-53704](PCSX2%20Patches/SLES-53704_D2B790EE.pnach) ||
 | Pirates - The Legend of Black Kat | [SLUS-20365](PCSX2%20Patches/SLUS-20365_4DD2DD77.pnach) [SLES-50680](PCSX2%20Patches/SLES-50680_E677B8F1.pnach) | |
 | Pirates of the Caribbean - At World's End | [SLES-54179](PCSX2%20Patches/SLES-54179_EB06962A.pnach) |
