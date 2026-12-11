@@ -9,4 +9,5 @@ patch=0,EE,0028C7C4,word,24040001
 [NTSC Mode]
 author=Gabominated
 description=NTSC mode at start.
-patch=0,EE,003A6784,word,10400006
+patch=0,EE,00274A08,word,00000000
+//003A6784
