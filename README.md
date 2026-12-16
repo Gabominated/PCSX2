@@ -266,6 +266,7 @@ PCSX2 is a PlayStation 2 emulator for PC. This project provides a list of patche
 | Last Job, The | [SLUS-66666](PCSX2%20Patches/SLUS-66666_59D124FD.pnach) |
 | Le Mans 24 Hours | [SLUS-20207](PCSX2%20Patches/SLUS-20207_67835861.pnach) [SLPM-62128](PCSX2%20Patches/SLPM-62128_39E38CC6.pnach) [SLES-50131](PCSX2%20Patches/SLES-50131_FEA030CB.pnach) |
 | Legacy of Kain - Soul Reaver 2 | [SLUS-20165 v1.01](PCSX2%20Patches/SLUS-20165_1771BFE4.pnach) [SLUS-20165 v2.00](PCSX2%20Patches/SLUS-20165_230CB71D.pnach) | |
+| Legend of Spyro, The - Dawn of the Dragon | [SLUS-21820](PCSX2%20Patches/SLUS-21820_A0108EEE.pnach) [SLES-55163](PCSX2%20Patches/SLES-55163_0B6A0E0C.pnach) |
 | Lemony Snicket's A Series of Unfortunate Events | [SLUS-21078](PCSX2%20Patches/SLUS-21078_4835F048.pnach) |
 | London Racer - Police Madness | [SLES-53536](PCSX2%20Patches/SLES-53536_84BFD6D4.pnach) |  |
 | London Racer - World Challenge | [SLES-51580](PCSX2%20Patches/SLES-51580_F97680AA.pnach) |  |

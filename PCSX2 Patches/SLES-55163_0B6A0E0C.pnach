@@ -1,0 +1,12 @@
+gametitle=The Legend of Spyro - Dawn of the Dragon SLES-55163 0B6A0E0C
+
+[NTSC Mode]
+author=Gabominated
+description=NTSC mode at start. HUD and UI a little offset.
+patch=0,EE,004EEFF8,word,24040051
+
+[Disable Blur/Bloom]
+author=Gabominated
+description=Disable post-processing blur/bloom effect.
+patch=1,EE,00228460,word,3C023E00
+//002283AC 0022842C

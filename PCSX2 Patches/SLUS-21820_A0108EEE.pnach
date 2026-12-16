@@ -1,0 +1,7 @@
+gametitle=The Legend of Spyro - Dawn of the Dragon
+
+[Disable Blur/Bloom]
+author=Gabominated
+description=Disable post-processing blur/bloom effect.
+patch=1,EE,00228480,word,3C023E00
+//002283CC 0022844C
