@@ -3,7 +3,8 @@ gametitle=Castleween PAL-M SLES-51249 EE3BCA71
 [50/60 FPS]
 author=Gabominated
 description=Might need EE Overclock (130%).
-patch=1,EE,00217344,word,3C030000 //3C030001
+patch=0,EE,0033D000,word,3C030000
+//00217344 00429C6C
 
 [Disable Blur]
 author=Gabominated
@@ -13,5 +14,5 @@ patch=1,EE,0049B5C8,word,00000000 //00080040
 [NTSC Mode]
 author=Gabominated
 description=NTSC Mode at start.
-patch=1,EE,0021561C,word,10450006 //14450006
-patch=1,EE,0049B5C0,word,000001c0 //00000200
+patch=0,EE,0033D01C,word,34630100
+//0021561C 0049B5C0

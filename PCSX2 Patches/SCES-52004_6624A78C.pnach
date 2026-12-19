@@ -1,5 +1,11 @@
 ﻿gametitle=Killzone PAL-M SCES-52004 6624A78C
 
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=Gabominated
+description=Sets widescreen mode to enabled.
+patch=0,EE,001C229C,word,24030001
+
 [50/60 FPS]
 author=Gabominated
 description=Might need EE overclock (130%).

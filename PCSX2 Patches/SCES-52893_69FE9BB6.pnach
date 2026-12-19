@@ -3,8 +3,9 @@ gametitle=Killzone PAL-E SCES-52893 69FE9BB6
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Gabominated
-description=Enable native widescreen.
-patch=1,EE,005DB164,word,00000001
+description=Sets widescreen mode to enabled.
+patch=0,EE,001C2384,word,24030001
+//005DB164
 
 [50/60 FPS]
 author=Gabominated
